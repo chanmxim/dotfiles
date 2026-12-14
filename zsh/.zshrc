@@ -52,7 +52,7 @@ bindkey -M viins '^W' backward-kill-word
 # -------------------------------------
 # Aliases 
 # -------------------------------------
-alias ls='ls -l --color=auto --group-directories-first'
+alias ls='ls -lt --color=auto --group-directories-first'
 
 # -------------------------------------
 # Prompt & Plugins
